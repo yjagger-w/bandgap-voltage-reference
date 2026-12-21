@@ -1,0 +1,99 @@
+LTspice 24.1.10 for Windows
+Circuit: line-regulation.net
+Start Time: Fri Dec 18 12:08:58 2026
+Options: reltol=1e-5
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 0
+method = trap
+reltol = 1e-05
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+vernier = 0.5
+Gmin = 4.35418e-06
+vernier = 0.666667
+vernier = 0.888888
+Gmin = 7.73794e-07
+vernier = 1
+Gmin = 8.6905e-08
+Gmin = 9.33136e-09
+vernier = 0.5
+vernier = 0.25
+Gmin = 3.38569e-09
+vernier = 0.125
+vernier = 0.0625
+vernier = 0.03125
+vernier = 0.015625
+vernier = 0.0078125
+vernier = 0.00390625
+vernier = 0.00195312
+vernier = 0.000976562
+vernier = 0.000488281
+Gmin = 0
+Gmin = 0
+Gmin stepping failed
+
+Starting source stepping with srcstepmethod=0
+Source Step = 3.0303%
+Source Step = 33.3333%
+Source Step = 44.5076%
+Source Step = 46.4015%
+Source Step = 48.2955%
+Source Step = 50.1894%
+Source Step = 52.0833%
+vernier = 0.09375
+Source Step = 54.1667%
+Source Step = 57.0076%
+Source Step = 59.8485%
+Source Step = 62.6894%
+Source Step = 65.5303%
+vernier = 0.140625
+Source Step = 68.5133%
+Source Step = 72.7746%
+Source Step = 77.036%
+Source Step = 81.2973%
+Source Step = 85.5587%
+Source Step = 89.8201%
+vernier = 0.210938
+Source Step = 96.2121%
+Source stepping succeeded in finding the operating point.
+
+.step temp=0Â°
+.step temp=27Â°
+.step temp=100Â°
+Total elapsed time: 5.790 seconds.
+
+Files loaded:
+line-regulation.net
+standard.bjt
+standard.mos
+tsmc180sim.txt
+

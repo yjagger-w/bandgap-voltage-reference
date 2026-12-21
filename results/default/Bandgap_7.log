@@ -1,0 +1,97 @@
+LTspice 24.1.10 for Windows
+Circuit: Bandgap_7.net
+Start Time: Fri Dec 18 11:33:02 2026
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 0
+method = trap
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+vernier = 0.5
+vernier = 0.666667
+Gmin = 4.6652e-06
+vernier = 0.888888
+Gmin = 7.9138e-07
+vernier = 1
+Gmin = 8.6905e-08
+Gmin = 9.33136e-09
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+Gmin = 5.28043e-09
+vernier = 0.166667
+vernier = 0.0833333
+vernier = 0.0416667
+vernier = 0.0208333
+vernier = 0.0104167
+vernier = 0.00520833
+Gmin = 5.06763e-09
+vernier = 0.00260417
+vernier = 0.00130208
+vernier = 0.000651042
+vernier = 0.000488281
+Gmin = 0
+Gmin stepping failed
+
+Starting source stepping with srcstepmethod=0
+Source Step = 3.0303%
+Source Step = 33.3333%
+Source Step = 40.5303%
+Source Step = 42.4242%
+Source Step = 44.3182%
+Source Step = 46.2121%
+Source Step = 48.1061%
+vernier = 0.09375
+Source Step = 50.4735%
+Source Step = 53.3144%
+Source Step = 56.1553%
+Source Step = 58.9962%
+Source Step = 61.8371%
+vernier = 0.140625
+Source Step = 65.2462%
+Source Step = 69.5076%
+Source Step = 73.7689%
+Source Step = 78.0303%
+Source Step = 82.2917%
+vernier = 0.210938
+Source Step = 87.1922%
+Source Step = 93.5843%
+Source Step = 99.9763%
+Source stepping succeeded in finding the operating point.
+
+Total elapsed time: 30.302 seconds.
+
+Files loaded:
+Bandgap_7.net
+standard.bjt
+standard.mos
+tsmc180sim.txt
+

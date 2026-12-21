@@ -1,0 +1,90 @@
+LTspice 24.1.10 for Windows
+Circuit: psrr.net
+Start Time: Fri Dec 18 12:09:13 2026
+Options: reltol=1e-5
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+reltol = 1e-05
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+Gmin = 1.6455e-06
+Gmin = 1.76685e-07
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+vernier = 0.0625
+vernier = 0.03125
+Gmin = 7.23701e-08
+vernier = 0.015625
+vernier = 0.0078125
+vernier = 0.00390625
+vernier = 0.00195312
+vernier = 0.000976562
+vernier = 0.000488281
+Gmin = 0
+Gmin stepping failed
+
+Starting source stepping with srcstepmethod=0
+Source Step = 3.0303%
+Source Step = 33.3333%
+Source Step = 38.8258%
+Source Step = 40.7197%
+Source Step = 42.6136%
+Source Step = 44.5076%
+Source Step = 46.4015%
+vernier = 0.09375
+Source Step = 48.6742%
+Source Step = 51.5152%
+Source Step = 54.3561%
+Source Step = 57.197%
+Source Step = 60.0379%
+vernier = 0.140625
+Source Step = 63.3049%
+Source Step = 67.5663%
+Source Step = 71.8277%
+Source Step = 76.089%
+Source Step = 80.3504%
+vernier = 0.210938
+Source Step = 85.0379%
+Source Step = 91.4299%
+Source Step = 97.822%
+Source stepping succeeded in finding the operating point.
+
+Total elapsed time: 2.760 seconds.
+
+Files loaded:
+psrr.net
+standard.bjt
+standard.mos
+tsmc180sim.txt
+

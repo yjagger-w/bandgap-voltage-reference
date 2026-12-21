@@ -1,0 +1,11 @@
+tsmc180sim.txt
+*.lib
+*.sub
+/*.raw
+/*.log
+/*.net
+*.op.raw.tmp
+*.bak
+*.plt
+.env*
+__pycache__/
